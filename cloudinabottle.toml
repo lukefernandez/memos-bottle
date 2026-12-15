@@ -1,0 +1,20 @@
+[app]
+name = "memos"
+version = "26.11.3"  # the Memos release in the Dockerfile
+description = "Memos, a self-hosted note-taking app"
+authors = ["Luke Fernandez"]
+
+[runtime.container]
+image = "Dockerfile"
+port = 5230
+
+[routing]
+health_check = "/healthz"
+# No public_paths: only the Bottle owner can reach Memos.
+
+[resources]
+memory_mb = 256
+cpu_cores = 0.25
+
+[data]
+app_data = true
