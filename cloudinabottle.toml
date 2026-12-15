@@ -13,7 +13,7 @@ health_check = "/healthz"
 # No public_paths: only the Bottle owner can reach Memos.
 
 [resources]
-memory_mb = 256
+memory_mb = 256  # Memos measured at 55-75 MB RSS
 cpu_cores = 0.25
 
 [data]
